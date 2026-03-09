@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Career Problem Solver</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f6fb;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:#0f172a;
+color:white;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:linear-gradient(135deg,#2563eb,#1e3a8a);
+color:white;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+/* SECTIONS */
+
+.section{
+padding:50px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+width:250px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* FORM */
+
+.form-box{
+background:white;
+padding:30px;
+width:350px;
+margin:auto;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+input{
+padding:10px;
+width:90%;
+margin:10px 0;
+}
+
+button{
+padding:10px 20px;
+background:#2563eb;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+#result{
+margin-top:20px;
+font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h2>Smart Internship Portal </h2>
+
+<div>
+<a href="#">Home</a>
+<a href="#">Problem</a>
+<a href="#">Solution</a>
+<a href="#">Try Tool</a>
+
+<a href="s.html">
+<button class="login-btn">Login</button>
+</a>
+</div>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1>Find the Right Internship for Your Skills</h1>
+
+<p>Helping students choose the right career path using skill analysis</p>
+
+</div>
+
+
+<!-- PROBLEM -->
+
+<div class="section">
+
+<h2>Problem</h2>
+
+<p>
+Students who face problems with  the internship according to their interest,
+and also find problems to find the right and secure internship</p>
+
+</div>
+
+
+<!-- SOLUTION -->
+
+<div class="section">
+
+<h2>Our Solution</h2>
+
+<p>
+Our platform analyzes student skills and recommends suitable internships
+and learning paths,
+This is a very right and secure internship, having different domains according to students intrest</p>
+
+</div>
+
+
+<!-- FEATURES -->
+
+<div class="section">
+
+<h2>Platform Features</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Skill Analysis</h3>
+<p>Analyze your current technical skills</p>
+</div>
+
+<div class="card">
+<h3>Internship Recommendation</h3>
+<p>Get internship suggestions instantly</p>
+</div>
+
+<div class="card">
+<h3>Career Guidance</h3>
+<p>Discover the right career path</p>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- TOOL -->
+
+<div class="section"></div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>Hackathon Project | Team "Error 404"</p>
+
+</footer>
+
+
+
+<script>
+
+function recommend(){
+
+let skill=document.getElementById("skill").value.toLowerCase();
+
+let result="";
+
+if(skill=="ai"){
+result="Recommended: Machine Learning Engineer Internship";
+}
+
+else if(skill=="web"){
+result="Recommended: Full Stack Web Developer Internship";
+}
+
+else if(skill=="data"){
+result="Recommended: Data Analyst Internship";
+}
+
+else if(skill=="cloud"){
+result="Recommended: Cloud Engineer Internship";
+}
+
+else{
+result="Suggested: Software Development Internship";
+}
+
+document.getElementById("result").innerText=result;
+
+}
+
+</script>
+
+</body>
+</html>

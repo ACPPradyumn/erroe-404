@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(to right,#6a11cb,#2575fc);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.form-box{
+background:white;
+padding:30px;
+border-radius:12px;
+width:350px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2{
+margin-bottom:20px;
+}
+
+input, textarea{
+width:90%;
+padding:10px;
+margin:8px 0;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+background:#2575fc;
+color:white;
+padding:10px;
+border:none;
+border-radius:6px;
+width:95%;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#1a5ed8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="form-box">
+
+<h2>Registration</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<textarea placeholder="Address" rows="3"></textarea>
+
+<label>Upload Resume</label>
+<input type="file" accept=".pdf,.doc,.docx">
+
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
